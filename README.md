@@ -45,7 +45,7 @@
   </p>
   
   <p align="center">
-    <img src="https://skillicons.dev/icons?i=bash,vim,linux,debian" />
+    <img src="https://skillicons.dev/icons?i=bash,vim,linux,nix" />
   </p>
   <br>
   <br>
